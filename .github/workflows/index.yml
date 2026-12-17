@@ -1,0 +1,42 @@
+name: Theme index
+
+# Pull requests: the archives are checked. Pushes to main: themes.json and
+# previews/ are rebuilt and committed when they change.
+on:
+  pull_request:
+    paths: ["themes/**", "tools/**"]
+  push:
+    branches: [main]
+    paths: ["themes/**", "tools/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: theme-index
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python3 -m unittest discover -s tools
+      - name: Build the index
+        run: python3 tools/make_index.py
+      - name: Commit the index
+        if: github.event_name == 'push'
+        run: |
+          git add -A themes.json previews
+          if git diff --cached --quiet; then
+            echo "Index unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the theme index"
+          git push
