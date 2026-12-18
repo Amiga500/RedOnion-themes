@@ -2,6 +2,8 @@
 
 Themes for [RedOnion](https://github.com/Amiga500/Onion), downloaded on the device from the Themes app with "Get more themes".
 
+Website: [RedOnion website](https://amiga500.github.io/RedOnion-site/), where the theme gallery is shown.
+
 ## Adding a theme
 
 1. Open a pull request that adds one archive to `themes/`, named `<Theme name> by <Author>.zip`.
