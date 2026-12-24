@@ -1,4 +1,17 @@
 {
  "version": 1,
- "themes": []
+ "themes": [
+  {
+   "name": "Liquid Glass Aurora by Guilhermecmt",
+   "author": "Guilhermecmt",
+   "file": "themes/Liquid Glass Aurora by Guilhermecmt.zip",
+   "size": 5478837,
+   "sha256": "eafcc216390d3599b0798842bce9b64b8711aa8306bed47bd627aa3f005aea0a",
+   "preview": "previews/Liquid Glass Aurora by Guilhermecmt.png",
+   "folders": [
+    "Liquid Glass Aurora"
+   ],
+   "description": "Dark glass over purple, pink and blue waves, for the menu, Tweaks, GameSwitcher, boot and charging screens. Made for 640x480. White symbols from Silky RedOnion by DiMo + fireball33x, logo by dredvm, Rubik font."
+  }
+ ]
 }
