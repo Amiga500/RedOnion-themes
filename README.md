@@ -7,7 +7,7 @@ Website: [RedOnion website](https://amiga500.github.io/RedOnion-site/), where th
 ## Adding a theme
 
 1. Open a pull request that adds one archive to `themes/`, named `<Theme name> by <Author>.zip`.
-2. The archive holds one folder per theme, each with its `config.json`. A pack holds several folders. Add a `preview.png` (640x480) to each folder, and optionally a short `description.txt`.
+2. The archive holds one folder per theme, each with its `config.json`. A pack holds several folders. Add a `preview.png` (480x360) to each folder, and optionally a short `description.txt`.
 3. The checks run on the pull request. When it is merged, `themes.json` and `previews/` are rebuilt automatically.
 
 Names may not start with a dot or contain `/ \ : * ? " < > | $` or a backtick. Folder names must be unique across all archives, ignoring case.
